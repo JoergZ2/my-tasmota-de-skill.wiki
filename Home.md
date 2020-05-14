@@ -60,4 +60,4 @@ Denkbar wäre auch ein dictionary, in denen die korrekten also für die Kommunik
 
 To be continued....
 
-[Änderungen / Changelogs](%C3%84nderungen---Changelogs)
+[Änderungen / Changelogs](https://github.com/JoergZ2/my-tasmota-de-skill/wiki/%C3%84nderungen--%5BChangelogs%5D)
