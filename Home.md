@@ -60,4 +60,4 @@ Denkbar wäre auch ein dictionary, in denen die korrekten also für die Kommunik
 
 To be continued....
 
-[Änderungen / Changelogs](./%C3%84nderungen---Changelogs)
+[Änderungen / Changelogs](%C3%84nderungen---Changelogs)
